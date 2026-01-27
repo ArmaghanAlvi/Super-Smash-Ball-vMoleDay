@@ -1,6 +1,6 @@
 <!-- TITLE AND SHORT DESCRIPTION -->
 <div align="center">
-  <h1 align="center">Super-Smash-Ball-vMoleDay</h1>
+  <h1 align="center">Super-Smash-Moles</h1>
   <p>A reskin of Super Smash Ball for my AP chem Mole Day project</p>
   <img src="README_logo.png" alt="Logo" width="1300" height="600">
 </div>
